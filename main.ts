@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I left on time, then spent twenty minutes in the driveway rehearsing how to explain being late, and it worked too well.";
+  'My barista wrote "Dave" on my cup, so I waited for Dave to claim it, and Dave, apparently, is me now.';
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
